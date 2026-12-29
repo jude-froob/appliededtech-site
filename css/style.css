@@ -1100,26 +1100,15 @@ h1, h2, h3 {
 
 /* ---------- January Teacher Challenge download page ---------- */
 
-.ch-hero { overflow: hidden; }
+.ch-hero { padding: 44px 0 36px; }
 
-.ch-hero .wrap {
-  max-width: 1000px;
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  align-items: center;
-  gap: 56px;
-}
+.ch-body { padding-top: 32px; }
+
+.ch-body .nl-region { margin-top: 0; }
 
 .nl-hero .ch-note {
   margin-top: 22px;
   font-size: 0.88rem;
-}
-
-.ch-sheet img {
-  width: 100%;
-  height: auto;
-  border-radius: 6px;
-  box-shadow: 0 24px 60px rgba(0,0,0,0.4);
 }
 
 .ch-steps { list-style: none; counter-reset: step; margin-top: 8px; }
@@ -1191,9 +1180,4 @@ h1, h2, h3 {
 @media (max-width: 720px) {
   .fr-card { grid-template-columns: 1fr; gap: 18px; padding: 18px; }
   .ch-step { padding-left: 52px; }
-}
-
-@media (max-width: 880px) {
-  .ch-hero .wrap { grid-template-columns: 1fr; gap: 36px; }
-  .ch-sheet { max-width: 340px; }
 }
