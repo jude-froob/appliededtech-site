@@ -1097,3 +1097,103 @@ h1, h2, h3 {
   .nl-banner-ctas { flex-direction: column; align-items: stretch; }
   .nl-banner-ctas .btn { text-align: center; }
 }
+
+/* ---------- January Teacher Challenge download page ---------- */
+
+.ch-hero { overflow: hidden; }
+
+.ch-hero .wrap {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.nl-hero .ch-note {
+  margin-top: 22px;
+  font-size: 0.88rem;
+}
+
+.ch-sheet img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.4);
+}
+
+.ch-steps { list-style: none; counter-reset: step; margin-top: 8px; }
+
+.ch-step {
+  counter-increment: step;
+  position: relative;
+  padding: 26px 0 26px 60px;
+  border-bottom: 1px solid rgba(31,31,46,0.1);
+}
+
+.ch-step::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 24px;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--violet);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: var(--violet);
+}
+
+.ch-step h3 { font-size: 1.35rem; color: var(--violet); margin-bottom: 6px; }
+
+.ch-prompt {
+  margin-top: 14px;
+  padding: 16px 18px;
+  background: var(--white);
+  border-left: 4px solid var(--lime);
+  border-radius: 0 10px 10px 0;
+}
+
+.ch-prompt .btn { margin-top: 12px; padding: 8px 18px; font-size: 0.86rem; }
+
+.ch-care {
+  margin-top: 16px;
+  padding: 14px 18px;
+  background: #FFF3EC;
+  border: 1px solid var(--tangerine);
+  border-radius: 10px;
+}
+
+.nl-body .fr-section { margin: 0 0 28px; }
+
+.fr-hero .wrap, .fr-body .wrap { max-width: 1000px; }
+
+.fr-card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 28px;
+  padding: 24px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(31,31,46,0.08);
+}
+
+.fr-img img { width: 100%; height: auto; border-radius: 8px; }
+.fr-card .eyebrow { color: var(--magenta); }
+.fr-card h3 { font-size: 1.7rem; color: var(--violet); margin: 8px 0; }
+.fr-card h3 a { text-decoration: none; }
+.fr-card p { margin-bottom: 16px; }
+
+@media (max-width: 720px) {
+  .fr-card { grid-template-columns: 1fr; gap: 18px; padding: 18px; }
+  .ch-step { padding-left: 52px; }
+}
+
+@media (max-width: 880px) {
+  .ch-hero .wrap { grid-template-columns: 1fr; gap: 36px; }
+  .ch-sheet { max-width: 340px; }
+}
