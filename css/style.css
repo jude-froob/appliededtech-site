@@ -1159,27 +1159,25 @@ h1, h2, h3 {
 
 .fr-hero .wrap, .fr-body .wrap { max-width: 1000px; }
 
-.fr-body { padding-top: 40px; }
-
-.fr-hero { padding: 48px 0 40px; }
-
 .fr-card {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 24px;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 32px;
   align-items: center;
-  margin-bottom: 18px;
-  padding: 22px 26px;
+  margin-bottom: 28px;
+  padding: 24px;
   background: var(--white);
   border-radius: 12px;
   box-shadow: 0 1px 3px rgba(31,31,46,0.08);
 }
 
+.fr-img img { width: 100%; height: auto; border-radius: 8px; }
 .fr-card .eyebrow { color: var(--magenta); }
-.fr-card h3 { font-size: 1.45rem; color: var(--violet); margin: 6px 0; }
+.fr-card h3 { font-size: 1.7rem; color: var(--violet); margin: 8px 0; }
 .fr-card h3 a { text-decoration: none; }
+.fr-card p { margin-bottom: 16px; }
 
 @media (max-width: 720px) {
-  .fr-card { grid-template-columns: 1fr; gap: 14px; padding: 20px; justify-items: start; }
+  .fr-card { grid-template-columns: 1fr; gap: 18px; padding: 18px; }
   .ch-step { padding-left: 52px; }
 }
